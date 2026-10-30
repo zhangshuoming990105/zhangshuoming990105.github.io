@@ -8,11 +8,13 @@ title: ""  # Hide the automatic page title
 
 I am a PhD candidate at the [State Key Laboratory of Processors](https://sklp.ict.ac.cn/), Institute of Computing Technology, CAS, and [University of Chinese Academy of Sciences](https://www.ucas.ac.cn/), advised by [Prof. Huimin Cui](https://cuihuimin.github.io/) and [Prof. Jiacheng Zhao](https://jiacheng.page/).
 
-My current research focuses on **kernel agents** and **large-scale multi-agent systems** — building LLM-driven agents that generate and optimize low-level kernels, and orchestrating large populations of agents to tackle complex system-level tasks. I am broadly interested in end-to-end system support for LLM workloads, from agent infrastructure to runtime orchestration. I received my B.Eng. in Computer Science from UCAS in 2021.
+My research and engineering focus on **Kernel & Infrastructure Agents** and **Live System Reconfiguration**. I build agents for low-level code and systems optimization, and study how systems can change their execution strategies while preserving state and continuing to run. I received my B.Eng. in Computer Science from UCAS in 2021.
 
 ## Research Vision
 
-I am increasingly drawn to **GPU kernel agents** and **large-scale multi-agent systems** as the two frontiers I care about most: the former pushes machine intelligence down to the metal — letting models reason about, write, and tune the kernels that power themselves; the latter scales it outward — turning many imperfect agents into a system that is competent, reliable, and cooperative. Underpinning both is the **infrastructure** that makes LLM generation controllable and trustworthy — from constrained and structured decoding to robust serving — so that what models produce can be relied upon, not merely hoped for. I believe **AGI is coming**, and I am committed to the *last-mile* engineering and exploration that will make it real — closing the gap between what current models can almost do and what intelligent systems must reliably deliver.
+I am interested in systems that stay running while their internal state, resource ownership, and execution strategies can be changed safely. [SPLASH](https://arxiv.org/abs/2609.37626) is my first step in this direction: it switches attention parallelism layouts while requests are running, reusing existing state and handing off at a batch boundary. My ongoing work explores this idea more broadly across systems infrastructure.
+
+I see this direction and kernel/infrastructure agents as mutually reinforcing. Agents can help discover, implement, and validate optimizations close to the hardware; systems that support live reconfiguration can give those agents a way to apply and evaluate changes during execution. My goal is to connect agent-driven optimization with the runtime mechanisms that make those optimizations usable in a running system.
 
 ## News
 
@@ -44,18 +46,16 @@ See the [full publication list]({{ "/publications/" | relative_url }}).
 
 ## Research Interests
 
-- Kernel agents — LLM-driven generation, optimization, and verification of low-level compute kernels
-- Large-scale multi-agent systems — orchestration, coordination, and infrastructure for many-agent workloads
-- LLM infrastructure and serving systems
-- Constrained and structured decoding — part of LLM infrastructure, for controllable and reliable generation
-- Reliability and safety for LLM-driven systems
+- **Kernel & Infrastructure Agents** — generation, optimization, and verification of low-level kernels and systems code
+- **Live System Reconfiguration** — changing runtime state, resource ownership, and execution strategies while preserving ongoing work
+- LLM serving, runtime systems, and constrained decoding
 
 ## Research Projects
 
 ### Current
 
-- **Kernel agents** — Building agentic pipelines that synthesize, tune, and verify high-performance kernels for AI accelerators with LLM-in-the-loop search and feedback.
-- **Large-scale multi-agent systems** — Designing orchestration and runtime support for populations of cooperating LLM agents on complex software-engineering and system-level tasks.
+- **Kernel & infrastructure agents** — Building agents that synthesize, tune, and verify kernels and systems code, using execution feedback to guide optimization.
+- **Live system reconfiguration** — Exploring how systems can retain state and adapt during execution, starting with [SPLASH](https://arxiv.org/abs/2609.37626)'s hot switching of attention parallelism layouts in LLM serving.
 - **Constrained and structured decoding** — Decoding as LLM infrastructure: constrained and grammar-based decoding for controllable, reliable, and safe generation.
 - **Grammar-guided code generation** — Decode-time grammars that steer LLMs with grammar constraints to produce syntactically and semantically valid code, eliminating invalid references by construction ([arXiv](https://arxiv.org/abs/2607.18357)).
 
