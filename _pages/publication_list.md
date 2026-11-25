@@ -19,7 +19,7 @@ permalink: /publications/
 - **[CCS 2026]** *When Grammar Guides the Attack: Uncovering Control-Plane Vulnerabilities in LLMs with Structured Output*
 
   Authors: **Shuoming Zhang**, Jiacheng Zhao<sup>*</sup>, Hanyuan Dong, Ruiyuan Xu, Zhicheng Li, Yangyu Zhang, Shuaijiang Li, Yuan Wen, Chunwei Xia, Zheng Wang, Xiaobing Feng, Huimin Cui
-  [[Download PDF]]({{"/_pdfs/ccs2026_grammar_attack.pdf" | relative_url }}) [[arXiv]](https://arxiv.org/abs/2503.24191)
+  [[Download PDF]]({{"/_pdfs/ccs2026_grammar_attack.pdf" | relative_url }}) [[ACM DL]](https://dl.acm.org/doi/10.1145/3830454.3832624) [[arXiv]](https://arxiv.org/abs/2503.24191)
 
 - **[ISCA 2026]** *Symbiotic MLLM Serving: Dynamically Balancing Parallelism Across GPUs and Resources Within GPUs*
 
