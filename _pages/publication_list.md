@@ -8,6 +8,11 @@ permalink: /publications/
 
 <sup>†</sup> equal contribution; <sup>*</sup> corresponding author(s)
 
+- **[ICLR 2027]** *Statecraft: Revoking Accumulated Instructions by Appending a System Message*
+
+  Authors: **Shuoming Zhang**<sup>†</sup>, Ruiyuan Xu<sup>†</sup>, Qiuchu Yu, Chuan Liu, Huimin Cui, Jiacheng Zhao
+  [[OpenReview]](https://openreview.net/forum?id=DBhUDhfJfh)
+
 - **[ICML 2026]** *CONTINUUM: Restoring the Contiguous Tensor Abstraction Efficiently for Dynamic AI Workloads via Hardware Virtualization* **[spotlight]**
 
   Authors: Yangyu Zhang<sup>†</sup>, **Shuoming Zhang**<sup>†</sup>, Chunwei Xia, Shuaijiang Li, Zhicheng Li, Ruiyuan Xu, Zheming Yang, Lei Chen, Yuan Wen, Guangli Li, Xiaobing Feng, Huimin Cui, Jiacheng Zhao<sup>*</sup>

@@ -18,6 +18,7 @@ I see this direction and kernel/infrastructure agents as mutually reinforcing. A
 
 ## News
 
+- **Dec 2026** — *Statecraft* accepted at **ICLR 2027**.
 - **Aug 2026** — First blog post: [*pi-think: Your Coding Agent's 'Private' Thoughts Are Just Tool Arguments*]({{ "/blogs/pi-think/" | relative_url }}).
 - **Jul 2026** — New preprint *Decode-Time Grammars: Constrained LLM Generation over a Refinement Order of Grammar Fragments* on [arXiv](https://arxiv.org/abs/2607.18357).
 - **Jul 2026** — *MoonBright* accepted at **OSDI 2026**.
@@ -31,6 +32,8 @@ I see this direction and kernel/infrastructure agents as mutually reinforcing. A
 
 ## Selected Publications
 
+- **[ICLR 2027]** *Statecraft: Revoking Accumulated Instructions by Appending a System Message* — **Shuoming Zhang**<sup>†</sup>, Ruiyuan Xu<sup>†</sup>, Qiuchu Yu, Chuan Liu, Huimin Cui, Jiacheng Zhao. [[OpenReview]](https://openreview.net/forum?id=DBhUDhfJfh)
+  Statecraft lets long-running agents adopt new instructions and drop revoked ones while preserving the cached prompt prefix.
 - **[arXiv 2026]** *SPLASH: Switching Parallel Layouts of Attention with Seamless Handoff for LLM Serving* — Chuan Liu, **Shuoming Zhang**<sup>*</sup>, Zhicheng Li, Qianqi Sun, Ruiyuan Xu, Qiuchu Yu, Xiyu Shi, Huimin Cui, Jiacheng Zhao. [[PDF]](https://arxiv.org/pdf/2609.37626) [[arXiv]](https://arxiv.org/abs/2609.37626)
 - **[arXiv 2026]** *Decode-Time Grammars: Constrained LLM Generation over a Refinement Order of Grammar Fragments* — **Shuoming Zhang**, Ruiyuan Xu, Haofeng Li, Qiuchu Yu, Yangyu Zhang, Chunwei Xia, Xiaobing Feng, Chenxi Wang, Huimin Cui, Jiacheng Zhao<sup>*</sup>
 - **[Architecture 2.0 @ ISCA 2026 workshop]** *From Skills to Tracelets: Dependency-Guided Transfer for LLM Kernel Agents* — **Shuoming Zhang**, Ruiyuan Xu, Qiuchu Yu, Guangli Li, Huimin Cui, Jiacheng Zhao<sup>*</sup>
