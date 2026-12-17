@@ -13,6 +13,11 @@ permalink: /publications/
   Authors: **Shuoming Zhang**<sup>†</sup>, Ruiyuan Xu<sup>†</sup>, Qiuchu Yu, Chuan Liu, Huimin Cui, Jiacheng Zhao
   [[OpenReview]](https://openreview.net/forum?id=DBhUDhfJfh)
 
+- **[EMNLP 2026 Findings]** *FHE-CodeEval: Benchmarking Large Language Models for Fully Homomorphic Encryption Code Generation*
+
+  Authors: Qiuchu Yu, Guangli Li, **Shuoming Zhang**, Ruiyuan Xu, Qihan Cai, Jingling Xue, Xiaobing Feng, Huimin Cui
+  [[ACL Anthology]](https://aclanthology.org/2026.findings-emnlp.600/)
+
 - **[ICML 2026]** *CONTINUUM: Restoring the Contiguous Tensor Abstraction Efficiently for Dynamic AI Workloads via Hardware Virtualization* **[spotlight]**
 
   Authors: Yangyu Zhang<sup>†</sup>, **Shuoming Zhang**<sup>†</sup>, Chunwei Xia, Shuaijiang Li, Zhicheng Li, Ruiyuan Xu, Zheming Yang, Lei Chen, Yuan Wen, Guangli Li, Xiaobing Feng, Huimin Cui, Jiacheng Zhao<sup>*</sup>
